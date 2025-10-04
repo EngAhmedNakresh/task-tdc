@@ -1,0 +1,800 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+html {
+    scroll-behavior: smooth;
+}
+nav{
+    background-color: #212121;
+    padding: 7px;
+    color: white;
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    left: 0px;
+    z-index: 4;
+}
+nav h2{
+    float: left;
+    padding: 19px 0px 15px 15%;
+}
+nav span{
+    color: #3eccb5;
+}
+.links ul li a:active{
+    transition: 1s;
+}
+.links{
+    float: right;
+    padding: 15px 15% 15px 0px;
+}
+.links ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 7px;
+}
+.links ul li .white{
+    text-decoration: none;
+    color: white;
+}
+.links ul li .white:hover{
+    color: #3eccb5;
+}
+.links ul li .color{
+    text-decoration: none;
+    color: #3eccb5;
+    font-weight: 600;
+    font-size: larger;
+}
+
+
+.poster{
+    background-image: url(../img/one.jpg);
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.poster-content{
+    color: white;
+}
+.poster-content h1{
+    font-size: 100px;
+    font-weight: 800;
+}
+.poster-content p{
+    letter-spacing: .45em;
+    font-style: unset;
+    margin-bottom: 30px;
+}
+.poster-content button{
+    border: none;
+    background-color: #58c0ae;
+    padding: 10px 45px;
+    height: 40px;
+    font-weight: 100;
+    transition: 1s;
+}
+.poster-content button:hover{
+    background-color: rgba(62, 204, 180, 0.505);
+    color: white;
+}
+
+
+
+
+
+
+
+
+.layer{
+    height: 90vh;
+    width: 100%;
+    background-image: url(../img/two.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.about{
+    background-color: white;
+    color: black;
+    text-align: center;
+    width: 416px;
+    height: 465px; 
+    padding: 100px 70px 0px;
+}
+.about h2{
+    font-size: 50px;
+    font-weight: 900;
+    padding: 15px;
+}
+.about p{
+    max-width: 100ch;
+    text-align: justify;
+    padding: 15px;
+}
+
+
+
+
+
+.our-company{
+    background-color: white;
+    text-align: center;
+    padding-bottom: 20px;
+    height: 210px;
+    padding-top:100px;
+}
+.our-company h2{
+    font-size: 45px;
+    font-weight: 900;
+    padding: 15px;
+}
+.our-company p{
+    padding: 5px;
+}
+
+
+
+
+
+.all{
+    display: flex;
+    justify-content: center;
+}
+.part{
+    position: relative;
+    overflow: hidden;
+}
+.part img{
+    width: 100%;
+    width: 400px;
+    height: 400px;
+}
+.contentt{
+    background-color:rgba(121, 120, 120, 0.572);
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    right: 0px;
+    left: 0px;
+    opacity: 0;
+    transition: .5s;
+}
+.contentt:hover{
+    opacity: 1;
+
+}
+
+
+
+
+
+.SPACES{
+    background-color: #3eccb5;
+    text-align: center;
+    height: 150px;
+    padding: 40px ;
+    margin-top: 15px;
+}
+.SPACES h2{
+    font-size: 45px;
+    font-weight: 900;
+    padding: 15px;
+    padding-top: 30px;
+}
+
+
+
+
+
+.two{
+    position: relative;
+    overflow: hidden;
+}
+.two:hover img{
+    filter: blur(5px);
+}
+.big-cards{
+    display: flex;
+    justify-items: center;
+}
+.double{
+    width: 90%;
+}
+.two img{
+    width: 100%;
+    height: 400px;
+}
+.content-img{
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    right: 0px;
+    left: 0px;
+    opacity: 0;
+    text-align: center;
+    color: white;
+    transition: .8s;
+}
+.content-img #heart{
+    position: absolute;
+    left: 1%;
+    bottom: 6%;
+}
+.content-img #share{
+    position: absolute;
+    right: 1%;
+    bottom: 6%;
+}
+.content-img h3{
+    padding-top: 200px;
+    font-size: x-large;
+    font-weight: 900;
+}
+.content-img:hover{
+    opacity: 1;
+}
+
+
+
+
+
+
+.MEMBERSHIP{
+    text-align: center;
+    padding-bottom: 30px;
+}
+.three{
+    display: flex;
+    justify-content: center;
+}
+.three p{
+    padding: 20px;
+    width: 300px;
+    text-align: justify;
+}
+.three p i{
+    margin-right: 15px;
+}
+.MEMBERSHIP p{
+    color: rgb(96, 96, 96);
+}
+.MEMBERSHIP h2{
+    font-size: 45px;
+    font-weight: 900;
+    padding-top: 50px;
+}
+.MEMBERSHIP p{
+    padding: 15px;
+    padding-bottom: 30px;
+}
+
+
+
+
+
+
+.conect-us{
+    text-align: center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/5.jpg");;
+    background-attachment: fixed;
+    position: relative;
+    color: white;
+    padding: 55px;
+    background-size: cover;
+}
+.conect-us h2{
+    font-size: 45px;
+    font-weight: 900;
+    padding: 15px;
+}
+.conect-us p{
+    padding: 8px;
+}
+form{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+form label{
+    text-align: start;
+}
+form input{
+    padding: 10px;
+    margin: 10px;
+    width: 250px;
+    border: none;
+    background-color: rgba(128, 128, 128, 0.76);
+}
+form input:hover{
+    background-color: #3eccb47a;
+}
+form button{
+    padding: 10px;
+    width: 275px;
+    border: none;
+    background-color: #3eccb5;
+}
+form button:hover{
+    color: white;
+    background-color: #3eccb4a3;
+}
+
+
+
+
+
+
+.static{
+    position: fixed;
+    bottom: 1.5%;
+    right: 2%;
+    left: 88%;
+    background-color: #58c0ae;
+    font-weight: 150;
+    text-align: center;
+    padding: 15px;
+}
+
+
+
+
+
+
+footer{
+    background-color: #333333;
+    padding: 30px;
+    color: white;
+}
+.content-footer p{
+    float: left;
+    padding-left: 25%;
+}
+.icoon{
+    float: right;
+    padding-right: 25%;
+}
+.icoon i{
+    padding: 7px;
+}
+
+
+
+
+
+.clear{
+    clear: both;
+}
+
+
+
+/* ---------------- RESPONSIVE DESIGN ---------------- */
+
+/* الموبايلات (من 320px إلى 575px) */
+@media (max-width: 575px) {
+  nav h2 {
+    float: none;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .links {
+    float: none;
+    padding: 0;
+    text-align: center;
+  }
+
+  .links ul {
+    padding: 0;
+  }
+
+  .links ul li {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .poster-content h1 {
+    font-size: 45px;
+  }
+
+  .poster-content p {
+    letter-spacing: 2px;
+  }
+
+  .poster-content button {
+    width: 70%;
+  }
+
+  .about {
+    width: 90%;
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .our-company {
+    height: auto;
+    padding: 50px 10px;
+  }
+
+  .all {
+    flex-wrap: wrap;
+  }
+
+  .part img {
+    width: 100%;
+    height: 300px;
+  }
+
+  .big-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .double {
+    width: 100%;
+  }
+
+  .two img {
+    height: 300px;
+  }
+
+  .three {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .three p {
+    width: 90%;
+  }
+
+  .conect-us {
+    padding: 30px 10px;
+  }
+
+  form input,
+  form button {
+    width: 80%;
+  }
+
+  .static {
+    left: auto;
+    right: 5%;
+    padding: 10px;
+  }
+
+  footer .content-footer p,
+  footer .icoon {
+    float: none;
+    text-align: center;
+    padding: 0;
+  }
+
+  .icoon {
+    margin-top: 10px;
+  }
+}
+
+/* التابلت (من 576px إلى 991px) */
+@media (min-width: 576px) and (max-width: 991px) {
+  nav h2 {
+    padding-left: 10%;
+  }
+
+  .links {
+    padding-right: 10%;
+  }
+
+  .poster-content h1 {
+    font-size: 70px;
+  }
+
+  .about {
+    width: 70%;
+    padding: 60px 30px;
+  }
+
+  .part img {
+    width: 300px;
+    height: 300px;
+  }
+
+  .double {
+    width: 100%;
+  }
+
+  .three p {
+    width: 250px;
+  }
+
+  .conect-us {
+    padding: 40px;
+  }
+
+  form input,
+  form button {
+    width: 60%;
+  }
+
+  footer .content-footer p {
+    padding-left: 10%;
+  }
+
+  footer .icoon {
+    padding-right: 10%;
+  }
+}
+
+/* الشاشات الكبيرة (من 992px فما فوق) */
+@media (min-width: 992px) {
+  .poster-content h1 {
+    font-size: 100px;
+  }
+
+  .about {
+    width: 416px;
+  }
+
+  .three p {
+    width: 300px;
+  }
+
+  .part img {
+    width: 400px;
+    height: 400px;
+  }
+}
+ /* -------------------------------------------------
+   ✅ NAVBAR STYLING (Responsive - No JS)
+------------------------------------------------- */
+.navbar {
+  background-color: #212121;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 10px 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.nav-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+}
+.logo span {
+  color: #3eccb5;
+}
+
+/* الروابط */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  transition: all 0.3s ease;
+}
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.nav-links li a:hover {
+  color: #3eccb5;
+}
+.nav-links li a.active {
+  color: #3eccb5;
+  font-weight: 600;
+}
+.nav-links li a.login {
+  color: #3eccb5;
+  font-weight: 600;
+  font-size: 1.05em;
+}
+
+/* زر القائمة */
+.menu-icon {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Checkbox toggle */
+#menu-toggle {
+  display: none;
+}
+
+/* ---------- MEDIA QUERIES ---------- */
+
+/* الموبايلات */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background-color: #212121;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 0;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.4s ease;
+  }
+
+  /* عند تفعيل القائمة */
+  #menu-toggle:checked ~ .nav-links {
+    max-height: 400px;
+    opacity: 1;
+  }
+}
+
+/* التابلت */
+@media (min-width: 769px) and (max-width: 991px) {
+  .nav-links {
+    gap: 15px;
+  }
+  .logo {
+    font-size: 25px;
+  }
+}
+
+/* الشاشات الكبيرة */
+@media (min-width: 992px) {
+  .navbar {
+    padding: 15px 0;
+  }
+}
+
+/* -------------------------------------------------
+   ✅ باقي الميديا للموقع كله
+------------------------------------------------- */
+
+/* الموبايل */
+@media (max-width: 575px) {
+  .poster-content h1 {
+    font-size: 45px;
+  }
+
+  .poster-content p {
+    letter-spacing: 2px;
+  }
+
+  .poster-content button {
+    width: 70%;
+  }
+
+  .about {
+    width: 90%;
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .our-company {
+    height: auto;
+    padding: 50px 10px;
+  }
+
+  .all {
+    flex-wrap: wrap;
+  }
+
+  .part img {
+    width: 100%;
+    height: 300px;
+  }
+
+  .big-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .double {
+    width: 100%;
+  }
+
+  .two img {
+    height: 300px;
+  }
+
+  .three {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .three p {
+    width: 90%;
+  }
+
+  .conect-us {
+    padding: 30px 10px;
+  }
+
+  form input,
+  form button {
+    width: 80%;
+  }
+
+  .static {
+    left: auto;
+    right: 5%;
+    padding: 10px;
+  }
+
+  footer .content-footer p,
+  footer .icoon {
+    float: none;
+    text-align: center;
+    padding: 0;
+  }
+
+  .icoon {
+    margin-top: 10px;
+  }
+}
+
+/* التابلت */
+@media (min-width: 576px) and (max-width: 991px) {
+  .poster-content h1 {
+    font-size: 70px;
+  }
+
+  .about {
+    width: 70%;
+    padding: 60px 30px;
+  }
+
+  .part img {
+    width: 300px;
+    height: 300px;
+  }
+
+  .double {
+    width: 100%;
+  }
+
+  .three p {
+    width: 250px;
+  }
+
+  .conect-us {
+    padding: 40px;
+  }
+
+  form input,
+  form button {
+    width: 60%;
+  }
+
+  footer .content-footer p {
+    padding-left: 10%;
+  }
+
+  footer .icoon {
+    padding-right: 10%;
+  }
+}
